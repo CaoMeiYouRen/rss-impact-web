@@ -19,7 +19,7 @@
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.2",
     "@sentry/vue": "^11.20.0",
-    "@smallwei/avue": "^3.9.5",
+    "@smallwei/avue": "^3.10.0",
     "@vercel/node": "^34.0.0",
     "@vueuse/core": "^15.1.0",
     "@vueuse/integrations": "^15.1.0",
