@@ -1,0 +1,2 @@
+import{q as s}from"./index-Dt1GSI61.js";import{u as a}from"./use-id-transformer-C5hQerZT.js";import{d as n,o as m,W as c,H as e}from"./vendor-BRd4Sqp5.js";import"./utils-nKPrn3xg.js";import"./elementPlusIcons-1wprD2V1.js";const h=n({__name:"WebhookLog",setup(_){const{postGet:o,preSave:t,preUpdate:r}=a(["articles"]);return(u,i)=>{const p=s;return m(),c(p,{model:"webhook-log","post-get":e(o),"pre-save":e(t),"pre-update":e(r)},null,8,["post-get","pre-save","pre-update"])}}});export{h as default};
+//# sourceMappingURL=WebhookLog-Uf5Ndvtx.js.map

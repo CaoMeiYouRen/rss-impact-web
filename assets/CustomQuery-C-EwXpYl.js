@@ -1,0 +1,2 @@
+import{q as n}from"./index-Dt1GSI61.js";import{u as p}from"./use-id-transformer-C5hQerZT.js";import{d as m,o as c,W as u,H as a}from"./vendor-BRd4Sqp5.js";import"./utils-nKPrn3xg.js";import"./elementPlusIcons-1wprD2V1.js";const C=m({__name:"CustomQuery",setup(_){const{postGet:r,preSave:t}=p(["categories","feeds"]),o=e=>(e=t(e),e);return(e,f)=>{const s=n;return c(),u(s,{model:"custom-query","post-get":a(r),"pre-save":o,"pre-update":o},null,8,["post-get"])}}});export{C as default};
+//# sourceMappingURL=CustomQuery-C-EwXpYl.js.map
