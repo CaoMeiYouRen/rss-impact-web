@@ -120,8 +120,8 @@ importers:
         specifier: ^5.4.0
         version: 5.4.0(@vue/compiler-sfc@3.5.43)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.44(typescript@5.9.3)))(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1))(vue@3.5.44(typescript@5.9.3))
       vue-shepherd:
-        specifier: ^6.0.0
-        version: 6.0.0(vue@3.5.44(typescript@5.9.3))
+        specifier: ^7.0.0
+        version: 7.0.0(vue@3.5.44(typescript@5.9.3))
       xlsx:
         specifier: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
         version: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
@@ -5948,11 +5948,11 @@ packages:
       vite:
         optional: true
 
-  vue-shepherd@6.0.0:
-    resolution: {integrity: sha512-vQPr8fp7SgGUu3bfJSD1nm8EQfjnnj92iaMf529HQSQHEPDfdPbeYf8MIa8vEjqsxJvu7NPC0913+HOyxarxbg==}
+  vue-shepherd@7.0.0:
+    resolution: {integrity: sha512-e0KtGkTCHpFs54nqNVpjt5yviuoqhwmigpBLecKSNGWIZ+5/yIGLo9kxhlWq3tBfUS6VxF/oETL8oejSxpu88A==}
     engines: {node: '>= 20'}
     peerDependencies:
-      vue: '>=3.0.0'
+      vue: ^3.0.0
 
   vue-tsc@3.3.13:
     resolution: {integrity: sha512-jE4/bXdOMSHVxEGgQCqNllJy+9N3Gx6tfSAsg0yhFK/MAN6eXqISihupnDEKSCt12VVnjN2gI3AqLYcqoh5x/A==}
@@ -12241,9 +12241,9 @@ snapshots:
       - unloader
       - webpack
 
-  vue-shepherd@6.0.0(vue@3.5.44(typescript@5.9.3)):
+  vue-shepherd@7.0.0(vue@3.5.44(typescript@5.9.3)):
     dependencies:
-      shepherd.js: 15.3.0
+      shepherd.js: 16.0.0
       vue: 3.5.44(typescript@5.9.3)
 
   vue-tsc@3.3.13(typescript@5.9.3):
