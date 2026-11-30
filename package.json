@@ -35,7 +35,7 @@
     "path-browserify": "^1.0.1",
     "path-to-regexp": "^9.0.0",
     "pinia": "^4.1.0",
-    "shepherd.js": "^15.3.0",
+    "shepherd.js": "^16.0.0",
     "universal-cookie": "^8.1.2",
     "vue": "^3.5.44",
     "vue-echarts": "^8.3.2",

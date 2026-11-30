@@ -105,8 +105,8 @@ importers:
         specifier: ^4.1.0
         version: 4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.44(typescript@5.9.3))
       shepherd.js:
-        specifier: ^15.3.0
-        version: 15.3.0
+        specifier: ^16.0.0
+        version: 16.0.0
       universal-cookie:
         specifier: ^8.1.2
         version: 8.1.2
@@ -5071,6 +5071,10 @@ packages:
 
   shepherd.js@15.3.0:
     resolution: {integrity: sha512-A9plZQ1qGX1aDLTrX0cbVowdnE0mOc1pjRie7O9c2cQHiDHI1zaxH2fVe65WH/2ch5nbK0JPu+vQecD7WYw5zw==}
+    engines: {node: '>= 20'}
+
+  shepherd.js@16.0.0:
+    resolution: {integrity: sha512-UvOpWdO57KBAKa5WoNsgpTBKDQNcbeSuMrSOrHgbMIhF7V/10t19aBidewUqpLukm9KQDbcAP9zReMvDlAvWlg==}
     engines: {node: '>= 20'}
 
   should-equal@2.0.0:
@@ -11244,6 +11248,8 @@ snapshots:
     dependencies:
       '@floating-ui/dom': 1.8.0
       deepmerge-ts: 8.0.2
+
+  shepherd.js@16.0.0: {}
 
   should-equal@2.0.0:
     dependencies:
