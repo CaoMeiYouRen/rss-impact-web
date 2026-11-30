@@ -1,2 +1,0 @@
-import{q as s}from"./index-Dt1GSI61.js";import{u as a}from"./use-id-transformer-C5hQerZT.js";import{d as n,o as m,W as c,H as e}from"./vendor-BRd4Sqp5.js";import"./utils-nKPrn3xg.js";import"./elementPlusIcons-1wprD2V1.js";const C=n({__name:"Category",setup(_){const{postGet:t,preSave:o,preUpdate:r}=a(["feeds"]);return(u,d)=>{const p=s;return m(),c(p,{model:"category","post-get":e(t),"pre-save":e(o),"pre-update":e(r)},null,8,["post-get","pre-save","pre-update"])}}});export{C as default};
-//# sourceMappingURL=Category-DZbPyXkC.js.map
