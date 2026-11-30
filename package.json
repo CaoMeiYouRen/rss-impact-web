@@ -21,7 +21,7 @@
     "@sentry/vue": "^11.20.0",
     "@smallwei/avue": "^3.9.5",
     "@vercel/node": "^34.0.0",
-    "@vueuse/core": "^15.0.0",
+    "@vueuse/core": "^15.1.0",
     "@vueuse/integrations": "^15.1.0",
     "animate.css": "^4.1.1",
     "axios": "^1.21.0",
