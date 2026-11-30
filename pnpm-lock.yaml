@@ -120,8 +120,8 @@ importers:
         specifier: ^5.4.0
         version: 5.4.0(@vue/compiler-sfc@3.5.43)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.44(typescript@5.9.3)))(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1))(vue@3.5.44(typescript@5.9.3))
       vue-shepherd:
-        specifier: ^6.0.0
-        version: 6.0.0(vue@3.5.44(typescript@5.9.3))
+        specifier: ^7.0.0
+        version: 7.0.0(vue@3.5.44(typescript@5.9.3))
       xlsx:
         specifier: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
         version: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
@@ -5073,6 +5073,10 @@ packages:
     resolution: {integrity: sha512-A9plZQ1qGX1aDLTrX0cbVowdnE0mOc1pjRie7O9c2cQHiDHI1zaxH2fVe65WH/2ch5nbK0JPu+vQecD7WYw5zw==}
     engines: {node: '>= 20'}
 
+  shepherd.js@16.0.0:
+    resolution: {integrity: sha512-UvOpWdO57KBAKa5WoNsgpTBKDQNcbeSuMrSOrHgbMIhF7V/10t19aBidewUqpLukm9KQDbcAP9zReMvDlAvWlg==}
+    engines: {node: '>= 20'}
+
   should-equal@2.0.0:
     resolution: {integrity: sha512-ZP36TMrK9euEuWQYBig9W55WPC7uo37qzAEmbjHz4gfyuXrEUgF8cUvQVO+w+d3OMfPvSRQJ22lSm8MQJ43LTA==}
 
@@ -5921,11 +5925,11 @@ packages:
       vite:
         optional: true
 
-  vue-shepherd@6.0.0:
-    resolution: {integrity: sha512-vQPr8fp7SgGUu3bfJSD1nm8EQfjnnj92iaMf529HQSQHEPDfdPbeYf8MIa8vEjqsxJvu7NPC0913+HOyxarxbg==}
+  vue-shepherd@7.0.0:
+    resolution: {integrity: sha512-e0KtGkTCHpFs54nqNVpjt5yviuoqhwmigpBLecKSNGWIZ+5/yIGLo9kxhlWq3tBfUS6VxF/oETL8oejSxpu88A==}
     engines: {node: '>= 20'}
     peerDependencies:
-      vue: '>=3.0.0'
+      vue: ^3.0.0
 
   vue-tsc@3.3.13:
     resolution: {integrity: sha512-jE4/bXdOMSHVxEGgQCqNllJy+9N3Gx6tfSAsg0yhFK/MAN6eXqISihupnDEKSCt12VVnjN2gI3AqLYcqoh5x/A==}
@@ -11245,6 +11249,8 @@ snapshots:
       '@floating-ui/dom': 1.8.0
       deepmerge-ts: 8.0.2
 
+  shepherd.js@16.0.0: {}
+
   should-equal@2.0.0:
     dependencies:
       should-type: 1.4.0
@@ -12192,9 +12198,9 @@ snapshots:
       - unloader
       - webpack
 
-  vue-shepherd@6.0.0(vue@3.5.44(typescript@5.9.3)):
+  vue-shepherd@7.0.0(vue@3.5.44(typescript@5.9.3)):
     dependencies:
-      shepherd.js: 15.3.0
+      shepherd.js: 16.0.0
       vue: 3.5.44(typescript@5.9.3)
 
   vue-tsc@3.3.13(typescript@5.9.3):
