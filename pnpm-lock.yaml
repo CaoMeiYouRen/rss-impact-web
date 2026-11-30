@@ -63,8 +63,8 @@ importers:
         specifier: ^34.0.0
         version: 34.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@vercel/build-utils@15.7.0)(rollup@4.62.2)(supports-color@7.2.0)
       '@vueuse/core':
-        specifier: ^15.0.0
-        version: 15.0.0(vue@3.5.44(typescript@5.9.3))
+        specifier: ^15.1.0
+        version: 15.1.0(vue@3.5.44(typescript@5.9.3))
       '@vueuse/integrations':
         specifier: ^15.1.0
         version: 15.1.0(async-validator@4.2.5)(axios@1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(nprogress@0.2.0)(universal-cookie@8.1.2)(vue@3.5.44(typescript@5.9.3))
@@ -206,7 +206,7 @@ importers:
         version: 5.9.3
       unplugin-auto-import:
         specifier: ^21.1.0
-        version: 21.1.0(@vueuse/core@15.0.0(vue@3.5.44(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.121.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1))(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1))
+        version: 21.1.0(@vueuse/core@15.1.0(vue@3.5.44(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.121.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1))(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1))
       unplugin-vue-components:
         specifier: ^32.0.0
         version: 32.1.0(esbuild@0.28.2)(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1))(vue@3.5.44(typescript@5.9.3))
@@ -2865,10 +2865,6 @@ packages:
   deep-is@0.1.4:
     resolution: {integrity: sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ==}
 
-  deepmerge-ts@8.0.2:
-    resolution: {integrity: sha512-uqbvqLUMrc6p0MO+WBRtTxY55hmyh94WRwI5a++PZe54X+bfVh59FSN7uWCBCW1CCVjzjnrwzfI8zidE2obMMw==}
-    engines: {node: '>=16.9.0'}
-
   defaults@1.0.4:
     resolution: {integrity: sha512-eFuaLoy/Rxalv2kr+lqMlUnrDWV+3j4pljOIJgLIhI058IQfWJ7vXhyEIHu+HtC738klGALYxOKDO0bQP3tg8A==}
 
@@ -5112,10 +5108,6 @@ packages:
   shebang-regex@3.0.0:
     resolution: {integrity: sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==}
     engines: {node: '>=8'}
-
-  shepherd.js@15.3.0:
-    resolution: {integrity: sha512-A9plZQ1qGX1aDLTrX0cbVowdnE0mOc1pjRie7O9c2cQHiDHI1zaxH2fVe65WH/2ch5nbK0JPu+vQecD7WYw5zw==}
-    engines: {node: '>= 20'}
 
   shepherd.js@16.0.0:
     resolution: {integrity: sha512-UvOpWdO57KBAKa5WoNsgpTBKDQNcbeSuMrSOrHgbMIhF7V/10t19aBidewUqpLukm9KQDbcAP9zReMvDlAvWlg==}
@@ -8935,8 +8927,6 @@ snapshots:
 
   deep-is@0.1.4: {}
 
-  deepmerge-ts@8.0.2: {}
-
   defaults@1.0.4:
     dependencies:
       clone: 1.0.4
@@ -11369,11 +11359,6 @@ snapshots:
 
   shebang-regex@3.0.0: {}
 
-  shepherd.js@15.3.0:
-    dependencies:
-      '@floating-ui/dom': 1.8.0
-      deepmerge-ts: 8.0.2
-
   shepherd.js@16.0.0: {}
 
   should-equal@2.0.0:
@@ -12078,7 +12063,7 @@ snapshots:
 
   unpipe@1.0.0: {}
 
-  unplugin-auto-import@21.1.0(@vueuse/core@15.0.0(vue@3.5.44(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.121.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1))(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1)):
+  unplugin-auto-import@21.1.0(@vueuse/core@15.1.0(vue@3.5.44(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.121.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1))(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1)):
     dependencies:
       local-pkg: 1.2.1
       magic-string: 1.4.2
@@ -12087,7 +12072,7 @@ snapshots:
       unplugin: 3.3.0(esbuild@0.28.2)(rollup@4.62.2)(vite@7.3.7(@types/node@26.6.6)(jiti@2.7.0)(sass@1.106.1)(tsx@4.21.0)(yaml@2.9.1))
       unplugin-utils: 0.3.2
     optionalDependencies:
-      '@vueuse/core': 15.0.0(vue@3.5.44(typescript@5.9.3))
+      '@vueuse/core': 15.1.0(vue@3.5.44(typescript@5.9.3))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
