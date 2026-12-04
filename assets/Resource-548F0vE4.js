@@ -1,2 +1,0 @@
-import{_ as r,q as e}from"./index--f_Cf4EA.js";import{o as c,W as t}from"./vendor--jf5Oovc.js";import"./utils-nKPrn3xg.js";import"./elementPlusIcons-9IpfwXlc.js";const s={};function n(_,a){const o=e;return c(),t(o,{model:"resource"})}const u=r(s,[["render",n]]);export{u as default};
-//# sourceMappingURL=Resource-548F0vE4.js.map
