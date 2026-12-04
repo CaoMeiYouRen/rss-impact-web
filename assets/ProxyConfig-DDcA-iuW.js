@@ -1,1 +1,0 @@
-import{_ as r,r as c}from"./index-yx2VibJe.js";import{o as t,W as n}from"./vendor--jf5Oovc.js";import"./utils-CrlSpiO9.js";import"./elementPlusIcons-9IpfwXlc.js";const e={};function s(_,a){const o=c;return t(),n(o,{model:"proxy-config"})}const d=r(e,[["render",s]]);export{d as default};

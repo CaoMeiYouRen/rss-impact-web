@@ -1,0 +1,1 @@
+import{_ as r,r as e}from"./index-C5nh0gtw.js";import{o as c,W as t}from"./vendor--jf5Oovc.js";import"./utils-CrlSpiO9.js";import"./elementPlusIcons-9IpfwXlc.js";const s={};function n(_,a){const o=e;return c(),t(o,{model:"resource"})}const u=r(s,[["render",n]]);export{u as default};
