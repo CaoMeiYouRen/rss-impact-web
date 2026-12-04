@@ -57,6 +57,7 @@ import { ref, computed, shallowRef } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { DatabaseInfoDto } from '@/api/api'
 import { api } from '@/api'
+import { logError } from '@/utils/error'
 
 const formDom = shallowRef()
 
@@ -73,7 +74,7 @@ const onCompactDatabase = async () => {
         }
     } catch (error) {
         ElMessage.error('执行失败！')
-        console.error(error)
+        logError(error)
     }
 }
 
@@ -92,7 +93,7 @@ const onDisableEmptyFeeds = async () => {
         }
     } catch (error) {
         ElMessage.error('执行失败！')
-        console.error(error)
+        logError(error)
     }
 }
 

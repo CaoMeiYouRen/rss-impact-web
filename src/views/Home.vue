@@ -10,6 +10,7 @@
                     ref="docs"
                     href="https://rss-docs.cmyr.dev/docs/usage"
                     target="_blank"
+                    rel="noopener noreferrer"
                     title="rss-impact-server docs"
                 >文档</a><br><br>
                 <!-- <span v-if="hasAI">您也可以点击右下角的图标启动 AI 文档助手解答问题</span> -->
@@ -22,6 +23,7 @@
                 由 <a
                     href="https://github.com/CaoMeiYouRen/rss-impact-server"
                     target="_blank"
+                    rel="noopener noreferrer"
                     title="rss-impact-server"
                 >rss-impact-server</a>
                 强力驱动
@@ -31,6 +33,7 @@
                     ref="issues"
                     href="https://github.com/CaoMeiYouRen/rss-impact-server/issues"
                     target="_blank"
+                    rel="noopener noreferrer"
                     title="rss-impact-server/issues"
                 >issues</a>
             </p>
@@ -43,12 +46,13 @@ import { onMounted, shallowRef, onBeforeUnmount, computed } from 'vue'
 import { useShepherd } from 'vue-shepherd'
 import { useUserStore } from '@/store/modules/user'
 import { VITE_PETERCAT_AI_TOKEN, VITE_DOMAIN } from '@/config/env'
+import { isHostAllowed } from '@/utils/helper'
 const userStore = useUserStore()
 
 const docs = shallowRef(null)
 const issues = shallowRef(null)
 
-const hasAI = computed(() => Boolean(VITE_PETERCAT_AI_TOKEN && location.host.endsWith(VITE_DOMAIN)))
+const hasAI = computed(() => Boolean(VITE_PETERCAT_AI_TOKEN && isHostAllowed(location.hostname, VITE_DOMAIN)))
 
 const tour = useShepherd({
     useModalOverlay: true,

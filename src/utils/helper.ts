@@ -145,6 +145,29 @@ export function getSafeFileName(filename: string) {
  */
 export const isHttpURL = (url: string) => /^(https?:\/\/)/.test(url)
 
+/**
+ * 判断当前 host 是否在允许的域名白名单内。
+ *
+ * 域名未配置时返回 false（fail-closed），避免空字符串让 `host.endsWith('')` 恒真；
+ * 只接受完全相等或子域名，避免 `evil-example.com` 命中 `example.com`。
+ *
+ * @param host 当前访问的 hostname
+ * @param domain 允许的域名（可通过 VITE_DOMAIN 配置）
+ */
+export function isHostAllowed(host: string, domain?: string | null): boolean {
+    const normalizedDomain = (domain || '')
+        .trim()
+        .toLowerCase()
+        .replace(/^https?:\/\//, '')
+        .replace(/\/.*$/, '')
+        .replace(/:\d+$/, '')
+    if (!normalizedDomain) {
+        return false
+    }
+    const normalizedHost = host.trim().toLowerCase()
+    return normalizedHost === normalizedDomain || normalizedHost.endsWith(`.${normalizedDomain}`)
+}
+
 export type Dictionary<T> = { [key: string]: T }
 
 export function getOtherQuery(query: Dictionary<string>) {
@@ -154,4 +177,13 @@ export function getOtherQuery(query: Dictionary<string>) {
         }
         return acc
     }, {} as Dictionary<string>)
+}
+
+/**
+ * 转义 SQL LIKE 通配符，避免用户输入的 % 与 _ 扩大查询范围
+ *
+ * @param value 用户输入
+ */
+export function escapeLike(value: string) {
+    return value.replaceAll('\\', '\\\\').replaceAll('%', '\\%').replaceAll('_', '\\_')
 }

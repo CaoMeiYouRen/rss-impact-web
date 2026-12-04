@@ -2,7 +2,8 @@ import { computed, onMounted, ref, Ref, unref, shallowRef } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { AvueCrudOption } from '@/interfaces/avue'
 import { ajax } from '@/utils/ajax'
-import { objectValueToString, remove$key, stringValueToObject, transformObjectByColumns } from '@/utils/helper'
+import { objectValueToString, remove$key, stringValueToObject, transformObjectByColumns, escapeLike } from '@/utils/helper'
+import { logError } from '@/utils/error'
 
 const Message = ElMessage
 const MessageBox = ElMessageBox
@@ -261,7 +262,7 @@ export function useCrudAjax<T extends Record<string, unknown> = any>(form: Ref<T
             Message.success('删除成功')
             await searchChange() // 重新拉取数据，直接删除会导致分页错误
         } catch (error) {
-            console.error(error)
+            logError(error)
             // 排除正常关闭
             if (typeof error === 'string' && ['cancel', 'close'].includes(error)) {
                 return
@@ -348,7 +349,7 @@ export function useCrudAjax<T extends Record<string, unknown> = any>(form: Ref<T
                             // $op: 'In',
                             // value,
                             $op: 'ILike', // 模糊查询
-                            value: `%${value.map((e) => e.replaceAll('%', '\\%')).join('%')}%`, // 模糊查询
+                            value: `%${value.map((e) => escapeLike(e)).join('%')}%`, // 模糊查询
                         },
                     ]
                 }
@@ -362,7 +363,7 @@ export function useCrudAjax<T extends Record<string, unknown> = any>(form: Ref<T
                     key,
                     {
                         $op: 'ILike', // 模糊查询
-                        value: `%${value?.replaceAll('%', '\\%')}%`, // 模糊查询
+                        value: `%${escapeLike(value)}%`, // 模糊查询
                     },
                 ]
             }
@@ -392,7 +393,7 @@ export function useCrudAjax<T extends Record<string, unknown> = any>(form: Ref<T
         try {
             await formDom.value?.dicInit()
         } catch (error) {
-            console.error(error)
+            logError(error)
         }
     }
 
@@ -404,7 +405,7 @@ export function useCrudAjax<T extends Record<string, unknown> = any>(form: Ref<T
         try {
             await formDom.value?.dicInit()
         } catch (error) {
-            console.error(error)
+            logError(error)
         }
     }
 

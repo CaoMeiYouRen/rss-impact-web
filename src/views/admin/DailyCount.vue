@@ -52,6 +52,7 @@ import { ElMessage, ElMessageBox } from 'element-plus'
 import { ref } from 'vue'
 import { useStatistics } from '@/hooks/use-statistics'
 import { api } from '@/api'
+import { logError } from '@/utils/error'
 
 use([GridComponent, LineChart, CanvasRenderer, TooltipComponent, LegendComponent])
 
@@ -76,7 +77,7 @@ async function onReCount() {
         ElMessage.success('重新统计成功')
         await onSearch()
     } catch (error) {
-        console.error(error)
+        logError(error)
         if (error === 'cancel') {
             return
         }

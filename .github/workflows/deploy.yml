@@ -10,7 +10,6 @@ on:
 permissions:
   contents: write
   pages: write
-  id-token: write
 
 # 只允许同时进行一次部署，跳过正在运行和最新队列之间的运行队列
 concurrency:

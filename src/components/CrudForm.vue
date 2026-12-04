@@ -25,6 +25,7 @@ import { ElMessage as Message } from 'element-plus'
 import { AjaxConfig, ajax } from '@/utils/ajax'
 import { AvueFormOption } from '@/interfaces/avue'
 import { isNullOrUndefined, remove$key } from '@/utils/helper'
+import { logError } from '@/utils/error'
 
 type Form = Record<string, unknown>
 
@@ -87,7 +88,7 @@ const submit = async (data: any, done: () => void) => {
         emit('submit', response)
         emit('success', response)
     } catch (error: any) {
-        console.error(error)
+        logError(error)
         // Message.error('提交失败！')
         emit('submit', error)
         emit('fail', error)
@@ -124,7 +125,7 @@ const getOption = async () => {
             initForm()
         }
     } catch (error) {
-        console.error(error)
+        logError(error)
         Message.error('获取表单配置失败')
     } finally {
         loading.value = false
@@ -164,7 +165,7 @@ const updateDic = async () => {
         // await formDom.value?.updateDic()
         await formDom.value?.dicInit()
     } catch (error) {
-        console.error(error)
+        logError(error)
     }
 }
 

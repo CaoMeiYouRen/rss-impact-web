@@ -99,7 +99,8 @@ export default defineConfig({
         // 增大代码块大小警告的阈值
         chunkSizeWarningLimit: 1024,
         minify: 'esbuild',
-        sourcemap: true,
+        // 生产产物会发布到公开站点，不生成 sourcemap，避免源码与接口结构被直接下载
+        sourcemap: false,
         rollupOptions: {
             output: {
                 // 手动划分代码块

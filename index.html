@@ -5,6 +5,11 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+        http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://hm.baidu.com https://s4.zstatic.net; style-src 'self' 'unsafe-inline' https://*.alicdn.com https://s4.zstatic.net; img-src 'self' data: blob: https: http://localhost:* http://127.0.0.1:*; font-src 'self' data: https://*.alicdn.com; connect-src 'self' https: ws: wss: http://localhost:* http://127.0.0.1:*; media-src 'self' https: http://localhost:* http://127.0.0.1:*; frame-src 'self' https://rss-docs.cmyr.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
     <title>RSS Impact</title>
     <link rel="stylesheet" href="https://at.alicdn.com/t/c/font_4497014_2eqjac6p7rj.css">
     <!-- <script src="https://s4.zstatic.net/npm/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
@@ -14,29 +19,6 @@
     <script src="https://s4.zstatic.net/npm/lottie-web@5.12.2/build/player/lottie.js" integrity="sha384-9PRmoHP4fdzvOWYSuumntsQhlLqWWJOgW/FQr0S6/RMgSmKPBanJxUFzL25Mt6Dp" crossorigin="anonymous"></script>
     <script src="https://s4.zstatic.net/npm/@petercatai/assistant@1.0.7/dist/umd/assistant.min.js" integrity="sha384-hAOOaF95kFVDoSVwD++9io03MoEekz6J/GnwKuCHdVFZSSlRJUPW5gj9sIUXbP8t" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://s4.zstatic.net/npm/@petercatai/assistant@1.0.7/dist/umd/assistant.min.css" integrity="sha384-KvQvP/Mk8shTDe+KrMb9YPIoHSaDEgtb6aV/sCpJOp4FKuQr8sguuwYDvCFOIhKX" crossorigin="anonymous"> -->
-    <script>
-        var _hmt = _hmt || [];
-        (function () {
-            let VITE_BAIDU_STATISTICS = '%VITE_BAIDU_STATISTICS%'
-            let VITE_DOMAIN = '%VITE_DOMAIN%'
-            let VITE_PETERCAT_AI_TOKEN = '%VITE_PETERCAT_AI_TOKEN%'
-            if (VITE_BAIDU_STATISTICS && location.host.endsWith(VITE_DOMAIN)) {
-                var hm = document.createElement("script");
-                hm.src = "https://hm.baidu.com/hm.js?" + VITE_BAIDU_STATISTICS;
-                var s = document.getElementsByTagName("script")[0];
-                s.parentNode.insertBefore(hm, s);
-            }
-            // if (VITE_PETERCAT_AI_TOKEN && location.host.endsWith(VITE_DOMAIN)) {
-            //     window.onload = () => {
-            //         window.petercat = PetercatLUI.initAssistant({
-            //             apiDomain: 'https://api.petercat.ai',
-            //             token: VITE_PETERCAT_AI_TOKEN,
-            //             clearMessage: true
-            //         });
-            //     }
-            // }
-        })();
-    </script>
 </head>
 
 <body>

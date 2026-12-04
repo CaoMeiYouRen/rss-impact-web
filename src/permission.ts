@@ -4,6 +4,7 @@ import '@/styles/nprogress.scss'
 import { useUserStore } from './store/modules/user'
 import { usePermissionStore } from './store/modules/permission'
 import { Dictionary, getOtherQuery } from './utils/helper'
+import { logError } from './utils/error'
 
 NProgress.configure({ showSpinner: false })
 
@@ -35,7 +36,7 @@ router.beforeEach(async (to, _, next) => {
                 next({ ...to, replace: true })
                 return
             } catch (error: any) {
-                console.error(error)
+                logError(error)
                 await userStore.logout()
                 // ElMessage.error(error?.message || '出现错误！')
                 // next(`/login?redirect=${to.path}`)

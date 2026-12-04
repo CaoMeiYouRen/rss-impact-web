@@ -85,6 +85,7 @@ import { api } from '@/api'
 import logo from '@/assets/images/logo.png'
 import { AvueFormOption } from '@/interfaces/avue'
 import { useAppStore } from '@/store/modules/app'
+import { logError } from '@/utils/error'
 
 const router = useRouter()
 const state = useAppStore()
@@ -174,7 +175,7 @@ const submit = async (form: RegisterDto, done: () => void) => {
             })
         }, 3000)
     } catch (error) {
-        console.error(error)
+        logError(error)
     } finally {
         done()
     }

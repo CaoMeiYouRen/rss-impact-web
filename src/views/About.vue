@@ -15,8 +15,16 @@
             </h2>
             <p class="about-description">
                 <b>CaoMeiYouRen</b><br>
-                博客: <a href="https://blog.cmyr.ltd" target="_blank">https://blog.cmyr.ltd</a><br>
-                GitHub: <a href="https://github.com/CaoMeiYouRen" target="_blank">@CaoMeiYouRen</a>
+                博客: <a
+                    href="https://blog.cmyr.ltd"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >https://blog.cmyr.ltd</a><br>
+                GitHub: <a
+                    href="https://github.com/CaoMeiYouRen"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >@CaoMeiYouRen</a>
             </p>
 
             <h2 class="about-subtitle">
@@ -24,10 +32,22 @@
             </h2>
             <p class="about-description">
                 GitHub:<br>
-                前端部分：<a href="https://github.com/CaoMeiYouRen/rss-impact-web" target="_blank">rss-impact-web</a><br>
-                后端部分：<a href="https://github.com/CaoMeiYouRen/rss-impact-server" target="_blank">rss-impact-server</a>
+                前端部分：<a
+                    href="https://github.com/CaoMeiYouRen/rss-impact-web"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >rss-impact-web</a><br>
+                后端部分：<a
+                    href="https://github.com/CaoMeiYouRen/rss-impact-server"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >rss-impact-server</a>
                 <br>
-                Demo: <a href="https://rss-demo.cmyr.dev" target="_blank">Demo 站</a>
+                Demo: <a
+                    href="https://rss-demo.cmyr.dev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >Demo 站</a>
             </p>
 
             <h2 class="about-subtitle">
@@ -55,6 +75,7 @@ import { onMounted, ref } from 'vue'
 import { VITE_GIT_HASH, VITE_GIT_DATE } from '@/config/env'
 import { timeFormat } from '@/utils/time'
 import { api } from '@/api'
+import { logError } from '@/utils/error'
 
 const frontendCommit = VITE_GIT_HASH
 const frontendCommitUrl = `https://github.com/CaoMeiYouRen/rss-impact-web/commit/${frontendCommit}`
@@ -66,11 +87,15 @@ const backendGitDate = ref('unknown')
 const backendVersion = ref('unknown')
 
 onMounted(async () => {
-    const res = await api.api.appGetHello() as any
-    backendCommit.value = res.gitHash
-    backendCommitUrl.value = res.commitUrl
-    backendGitDate.value = timeFormat(res.gitDate, 'YYYY-MM-DD HH:mm:ss')
-    backendVersion.value = res.version
+    try {
+        const res = await api.api.appGetHello() as any
+        backendCommit.value = res.gitHash
+        backendCommitUrl.value = res.commitUrl
+        backendGitDate.value = timeFormat(res.gitDate, 'YYYY-MM-DD HH:mm:ss')
+        backendVersion.value = res.version
+    } catch (error) {
+        logError(error)
+    }
 })
 
 </script>

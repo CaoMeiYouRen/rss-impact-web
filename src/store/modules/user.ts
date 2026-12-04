@@ -1,14 +1,18 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
-import { isEmpty } from 'lodash-es'
 import { LoginDto, User } from '@/api/api'
 import { api } from '@/api'
 import * as storage from '@/utils/storage'
 
 export const useUserStore = defineStore('user', () => {
-    const user = ref<User | null>(storage.getUser() || null)
+    // 兼容旧版本：清理历史上可能已写入 localStorage 的 accessToken/password 等字段
+    const initialUser = storage.toStoredUser(storage.getUser())
+    if (initialUser) {
+        storage.setUser(initialUser)
+    }
+    const user = ref<storage.StoredUser | null>(initialUser)
     const isLoadRoutes = ref(false)
-    const isLogin = computed(() => !isEmpty(user.value))
+    const isLogin = computed(() => Boolean(user.value))
 
     const setIsLoadRoutes = (value: boolean) => {
         isLoadRoutes.value = value
@@ -29,8 +33,10 @@ export const useUserStore = defineStore('user', () => {
     }
 
     const setUser = (newUser: User) => {
-        user.value = newUser
-        storage.setUser(newUser)
+        // 仅保存展示所需字段，避免 accessToken/password 等敏感信息进入 localStorage
+        const storedUser = storage.toStoredUser(newUser)
+        user.value = storedUser
+        storage.setUser(storedUser as storage.StoredUser)
     }
 
     const getUserInfo = async () => {

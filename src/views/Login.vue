@@ -118,6 +118,7 @@ import logo from '@/assets/images/logo.png'
 import { AvueFormOption } from '@/interfaces/avue'
 import { useAppStore } from '@/store/modules/app'
 import { Dictionary, getOtherQuery } from '@/utils/helper'
+import { logError } from '@/utils/error'
 
 const router = useRouter()
 const userStore = useUserStore()
@@ -193,7 +194,7 @@ const submit = async (form: LoginDto, done: () => void) => {
             query: otherQuery.value,
         })
     } catch (error) {
-        console.error(error)
+        logError(error)
     } finally {
         done()
     }
@@ -233,7 +234,7 @@ const onAuth0LoginCallback = async () => {
             })
         }
     } catch (error) {
-        console.error(error)
+        logError(error)
         await userStore.logout()
     }
 }
