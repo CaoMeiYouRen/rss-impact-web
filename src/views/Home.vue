@@ -42,17 +42,13 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted, shallowRef, onBeforeUnmount, computed } from 'vue'
+import { onMounted, shallowRef, onBeforeUnmount } from 'vue'
 import { useShepherd } from 'vue-shepherd'
 import { useUserStore } from '@/store/modules/user'
-import { VITE_PETERCAT_AI_TOKEN, VITE_DOMAIN } from '@/config/env'
-import { isHostAllowed } from '@/utils/helper'
 const userStore = useUserStore()
 
 const docs = shallowRef(null)
 const issues = shallowRef(null)
-
-const hasAI = computed(() => Boolean(VITE_PETERCAT_AI_TOKEN && isHostAllowed(location.hostname, VITE_DOMAIN)))
 
 const tour = useShepherd({
     useModalOverlay: true,
