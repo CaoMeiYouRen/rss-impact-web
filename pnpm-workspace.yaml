@@ -40,6 +40,7 @@ overrides:
   hosted-git-info@>=3.0.0 <3.0.8: ^3.0.8
   brace-expansion: ^1.1.18
   katex: ^0.18.2
+  vite: ^7.3.8
 onlyBuiltDependencies:
   - "@parcel/watcher"
   - "@scarf/scarf"
