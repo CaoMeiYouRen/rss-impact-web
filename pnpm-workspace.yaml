@@ -25,7 +25,7 @@ overrides:
   fast-uri: ^3.1.6
   flatted: ^3.4.2
   lodash: ^4.17.24
-  minimatch: ^3.1.4
+  minimatch@^3: ^3.1.4
   picomatch: ^4.0.4
   smol-toml: ^1.6.1
   srvx: ^0.11.13
@@ -38,7 +38,7 @@ overrides:
   ws: ^8.23.0
   hosted-git-info@<2.8.9: ^2.8.9
   hosted-git-info@>=3.0.0 <3.0.8: ^3.0.8
-  brace-expansion: ^1.1.18
+  brace-expansion@^1: ^1.1.18
   katex: ^0.18.2
   vite: ^7.3.8
   semver@7: ^7.8.6
@@ -53,4 +53,5 @@ allowBuilds:
   esbuild: true
   vue-demi: true
 minimumReleaseAgeExclude:
+  - eslint-config-cmyr@3.0.0-beta.4
   - tar@7.5.22
