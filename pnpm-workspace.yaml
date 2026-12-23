@@ -43,6 +43,7 @@ overrides:
   vite: ^7.3.8
   semver@7: ^7.8.6
   minimatch@10: ^10.2.3
+  domutils@^3: ^4.1.0
 onlyBuiltDependencies:
   - "@parcel/watcher"
   - "@scarf/scarf"
