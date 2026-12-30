@@ -1,1 +1,0 @@
-import{_ as r,r as e}from"./index-Cl3Gzp06.js";import{W as t,o as c}from"./vendor--jf5Oovc.js";import"./utils-CYNABUhG.js";import"./elementPlusIcons-9IpfwXlc.js";const s={};function n(_,a){const o=e;return c(),t(o,{model:"user"})}const d=r(s,[["render",n]]);export{d as default};
