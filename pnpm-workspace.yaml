@@ -20,7 +20,7 @@ overrides:
   "@tootallnate/once": ^2.0.1
   glob: ^14.0.6
   handlebars: ^4.7.10
-  js-yaml: ^4.3.2
+  js-yaml: ^4.3.3
   "@isaacs/brace-expansion": ^5.0.1
   fast-uri: ^3.1.6
   flatted: ^3.4.2
@@ -35,7 +35,7 @@ overrides:
   ajv@>=8.0.0: 8.18.0
   semver@<5.7.2: ^5.7.2
   "zod@>=4.0.0 <4.6.6": ^4.6.6
-  ws: ^8.23.0
+  ws: ^8.23.4
   hosted-git-info@<2.8.9: ^2.8.9
   hosted-git-info@>=3.0.0 <3.0.8: ^3.0.8
   brace-expansion@^1: ^1.1.18
