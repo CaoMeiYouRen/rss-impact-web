@@ -64,7 +64,7 @@ importers:
         version: 11.20.0(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
       '@smallwei/avue':
         specifier: ^3.10.0
-        version: 3.10.0(@element-plus/icons-vue@2.3.2(vue@3.5.46(typescript@6.0.3)))(debug@4.4.3(supports-color@7.2.0))(element-plus@2.14.9(vue@3.5.46(typescript@6.0.3)))(supports-color@7.2.0)(vue@3.5.46(typescript@6.0.3))
+        version: 3.10.0(@element-plus/icons-vue@2.3.2(vue@3.5.46(typescript@6.0.3)))(debug@4.4.3(supports-color@7.2.0))(element-plus@2.14.10(vue@3.5.46(typescript@6.0.3)))(supports-color@7.2.0)(vue@3.5.46(typescript@6.0.3))
       '@vercel/node':
         specifier: ^34.0.0
         version: 34.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@vercel/build-utils@15.7.0)(rollup@4.62.2)(supports-color@7.2.0)
@@ -87,8 +87,8 @@ importers:
         specifier: ^6.1.0
         version: 6.1.0
       element-plus:
-        specifier: ^2.14.9
-        version: 2.14.9(vue@3.5.46(typescript@6.0.3))
+        specifier: ^2.14.10
+        version: 2.14.10(vue@3.5.46(typescript@6.0.3))
       file-saver:
         specifier: ^2.0.5
         version: 2.0.5
@@ -3101,8 +3101,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  element-plus@2.14.9:
-    resolution: {integrity: sha512-ugBD9sxCQNLNhqzQLB2xdtkqGAE395pJ/p8ck8wzKS490lAf6OfANOuZN3+n97fFA7DfTgn/8W+p74e9IIMUYQ==}
+  element-plus@2.14.10:
+    resolution: {integrity: sha512-L1a9UR+xlIWt0jnybHZhRAwT3aH8CXl3bl4GjIB0N4UmjZ6oTiQg65XkdnH2TRNAbjShK+gyoQAVqW4/oRikHA==}
     peerDependencies:
       vue: ^3.3.7
 
@@ -5961,8 +5961,8 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
-  vue-component-type-helpers@3.3.14:
-    resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
+  vue-component-type-helpers@3.4.5:
+    resolution: {integrity: sha512-Q3SRybg6VB/BWGXDKKjoDNm0N8zyzOB7R00ctW13ePfE5FXU0OQupaNucmXFuMU4aQEzW4p7gvcsvbV1yFbX7A==}
 
   vue-echarts@8.3.2:
     resolution: {integrity: sha512-FbJD49OZZZv1I8aclHQ+gcQxU+Y9nNWQMuod1sewE7/YjGQUJAaeVcf6WrSfQDBRPke+WoVsUtdRFIqPOsRrnw==}
@@ -7382,14 +7382,14 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
-  '@smallwei/avue@3.10.0(@element-plus/icons-vue@2.3.2(vue@3.5.46(typescript@6.0.3)))(debug@4.4.3(supports-color@7.2.0))(element-plus@2.14.9(vue@3.5.46(typescript@6.0.3)))(supports-color@7.2.0)(vue@3.5.46(typescript@6.0.3))':
+  '@smallwei/avue@3.10.0(@element-plus/icons-vue@2.3.2(vue@3.5.46(typescript@6.0.3)))(debug@4.4.3(supports-color@7.2.0))(element-plus@2.14.10(vue@3.5.46(typescript@6.0.3)))(supports-color@7.2.0)(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@element-plus/icons-vue': 2.3.2(vue@3.5.46(typescript@6.0.3))
       async-validator: 4.2.5
       axios: 1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       countup.js: 1.9.3
       dayjs: 1.11.23
-      element-plus: 2.14.9(vue@3.5.46(typescript@6.0.3))
+      element-plus: 2.14.10(vue@3.5.46(typescript@6.0.3))
       lodash: 4.18.1
       lodash-es: 4.18.1
       qrcode-generator: 2.0.4
@@ -9138,7 +9138,7 @@ snapshots:
       signal-exit: 4.0.2
       time-span: 4.0.0
 
-  element-plus@2.14.9(vue@3.5.46(typescript@6.0.3)):
+  element-plus@2.14.10(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@ctrl/tinycolor': 4.3.2
       '@element-plus/icons-vue': 2.3.2(vue@3.5.46(typescript@6.0.3))
@@ -9155,7 +9155,7 @@ snapshots:
       memoize-one: 6.0.0
       normalize-wheel-es: 1.2.0
       vue: 3.5.46(typescript@6.0.3)
-      vue-component-type-helpers: 3.3.14
+      vue-component-type-helpers: 3.4.5
 
   emoji-regex@10.6.0: {}
 
@@ -12317,7 +12317,7 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-component-type-helpers@3.3.14: {}
+  vue-component-type-helpers@3.4.5: {}
 
   vue-echarts@8.3.2(echarts@6.1.0)(vue@3.5.46(typescript@6.0.3)):
     dependencies:
