@@ -1,0 +1,1 @@
+import{_ as r,r as t}from"./index-DxfQwNkc.js";import{o as c,Y as e}from"./vendor-D16vhtpq.js";import"./utils-CYNABUhG.js";import"./elementPlusIcons-7SDuIiBM.js";const n={};function s(_,a){const o=t;return c(),e(o,{model:"article"})}const l=r(n,[["render",s]]);export{l as default};
