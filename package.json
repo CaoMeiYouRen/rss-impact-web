@@ -63,7 +63,7 @@
     "eslint-plugin-vue": "^10.14.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.35",
     "sass": "^1.108.2",
     "semantic-release": "^21.0.1",
     "sonda": "^0.14.0",
