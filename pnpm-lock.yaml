@@ -199,8 +199,8 @@ importers:
         specifier: ^21.0.1
         version: 21.0.1(supports-color@7.2.0)
       sonda:
-        specifier: ^0.14.0
-        version: 0.14.0
+        specifier: ^0.15.0
+        version: 0.15.0
       stylelint:
         specifier: ^18.2.0
         version: 18.2.0
@@ -5218,8 +5218,8 @@ packages:
     resolution: {integrity: sha512-j7WyPdf0CJoutMzMoPLF/bVXHtKZIT9Rb4eGeEbWw8X2t5oirjPgpL+OpaENZrILYaXqYwnVH+qgUwVbl+pUJQ==}
     engines: {node: '>= 18'}
 
-  sonda@0.14.0:
-    resolution: {integrity: sha512-NAneRzAkk8KTW1G/Z8n3kUIUjZ8u6B1yRGq1onkD+D93CSOq/aTRVkHHutD/9R6M72Jei3AIpCbkSr8tjzZVdw==}
+  sonda@0.15.0:
+    resolution: {integrity: sha512-z6jRDX19hk5iE11IT6qSsBN4m0Q6hhVV1hvfImFyTd6KUDyKxP7oI2qeMSDgV0PgYhsOyc69jedCpGsNm+Wxuw==}
     engines: {node: '>=22.12'}
     hasBin: true
 
@@ -11549,7 +11549,7 @@ snapshots:
   smol-toml@1.9.1:
     optional: true
 
-  sonda@0.14.0:
+  sonda@0.15.0:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       tiny-open: 1.3.0
