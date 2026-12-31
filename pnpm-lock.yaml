@@ -191,7 +191,7 @@ importers:
         version: 17.6.2
       postcss:
         specifier: ^8.5.18
-        version: 8.5.32
+        version: 8.5.35
       sass:
         specifier: ^1.108.2
         version: 1.108.2
@@ -206,7 +206,7 @@ importers:
         version: 18.2.0
       stylelint-config-cmyr:
         specifier: ^1.1.0
-        version: 1.1.0(postcss@8.5.32)(stylelint@18.2.0)
+        version: 1.1.0(postcss@8.5.35)(stylelint@18.2.0)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -4854,8 +4854,8 @@ packages:
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
 
-  postcss@8.5.32:
-    resolution: {integrity: sha512-LJlKCCAUFKOuZxipUdYw1NzIITEsPcgyOG9LkvRJvuKj/bRzbuRY0ARXvL0pWGpsZvn8jku+LMep2eU0seHp8g==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   prelude-ls@1.2.1:
@@ -5224,6 +5224,10 @@ packages:
 
   source-map-js@1.2.4:
     resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+    engines: {node: '>=6.0.0'}
+
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
   source-map@0.6.1:
@@ -8235,7 +8239,7 @@ snapshots:
       '@vue/shared': 3.5.44
       estree-walker: 2.0.2
       magic-string: 0.30.21
-      postcss: 8.5.32
+      postcss: 8.5.35
       source-map-js: 1.2.2
 
   '@vue/compiler-sfc@3.5.46':
@@ -8247,7 +8251,7 @@ snapshots:
       '@vue/shared': 3.5.46
       estree-walker: 2.0.2
       magic-string: 0.30.21
-      postcss: 8.5.32
+      postcss: 8.5.35
       source-map-js: 1.2.4
 
   '@vue/compiler-ssr@3.5.44':
@@ -10993,44 +10997,44 @@ snapshots:
   possible-typed-array-names@1.1.0:
     optional: true
 
-  postcss-html@2.0.1(postcss@8.5.32):
+  postcss-html@2.0.1(postcss@8.5.35):
     dependencies:
       htmlparser2: 9.1.0
       js-tokens: 9.0.0
-      postcss: 8.5.32
-      postcss-safe-parser: 7.0.1(postcss@8.5.32)
+      postcss: 8.5.35
+      postcss-safe-parser: 7.0.1(postcss@8.5.35)
 
   postcss-media-query-parser@0.2.3: {}
 
   postcss-resolve-nested-selector@0.1.7: {}
 
-  postcss-safe-parser@7.0.1(postcss@8.5.32):
+  postcss-safe-parser@7.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.32
+      postcss: 8.5.35
 
-  postcss-safe-parser@7.1.0(postcss@8.5.32):
+  postcss-safe-parser@7.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.32
+      postcss: 8.5.35
 
-  postcss-scss@4.0.9(postcss@8.5.32):
+  postcss-scss@4.0.9(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.32
+      postcss: 8.5.35
 
   postcss-selector-parser@7.2.1:
     dependencies:
       util-deprecate: 1.0.2
 
-  postcss-sorting@10.0.0(postcss@8.5.32):
+  postcss-sorting@10.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.32
+      postcss: 8.5.35
 
   postcss-value-parser@4.2.0: {}
 
-  postcss@8.5.32:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.18
       picocolors: 1.1.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   prelude-ls@1.2.1: {}
 
@@ -11538,6 +11542,8 @@ snapshots:
 
   source-map-js@1.2.4: {}
 
+  source-map-js@1.3.0: {}
+
   source-map@0.6.1: {}
 
   spawn-error-forwarder@1.0.0: {}
@@ -11717,31 +11723,31 @@ snapshots:
     dependencies:
       js-tokens: 10.0.0
 
-  stylelint-config-cmyr@1.1.0(postcss@8.5.32)(stylelint@18.2.0):
+  stylelint-config-cmyr@1.1.0(postcss@8.5.35)(stylelint@18.2.0):
     dependencies:
-      postcss: 8.5.32
-      postcss-html: 2.0.1(postcss@8.5.32)
-      postcss-scss: 4.0.9(postcss@8.5.32)
+      postcss: 8.5.35
+      postcss-html: 2.0.1(postcss@8.5.35)
+      postcss-scss: 4.0.9(postcss@8.5.35)
       stylelint: 18.2.0
-      stylelint-config-html: 2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint@18.2.0)
-      stylelint-config-recommended-scss: 17.0.1(postcss@8.5.32)(stylelint@18.2.0)
+      stylelint-config-html: 2.0.0(postcss-html@2.0.1(postcss@8.5.35))(stylelint@18.2.0)
+      stylelint-config-recommended-scss: 17.0.1(postcss@8.5.35)(stylelint@18.2.0)
       stylelint-config-standard: 41.1.0(stylelint@18.2.0)
       stylelint-order: 8.1.3(stylelint@18.2.0)
       stylelint-scss: 7.5.0(stylelint@18.2.0)
 
-  stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint@18.2.0):
+  stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.35))(stylelint@18.2.0):
     dependencies:
-      postcss-html: 2.0.1(postcss@8.5.32)
+      postcss-html: 2.0.1(postcss@8.5.35)
       stylelint: 18.2.0
 
-  stylelint-config-recommended-scss@17.0.1(postcss@8.5.32)(stylelint@18.2.0):
+  stylelint-config-recommended-scss@17.0.1(postcss@8.5.35)(stylelint@18.2.0):
     dependencies:
-      postcss-scss: 4.0.9(postcss@8.5.32)
+      postcss-scss: 4.0.9(postcss@8.5.35)
       stylelint: 18.2.0
       stylelint-config-recommended: 18.0.0(stylelint@18.2.0)
       stylelint-scss: 7.5.0(stylelint@18.2.0)
     optionalDependencies:
-      postcss: 8.5.32
+      postcss: 8.5.35
 
   stylelint-config-recommended@18.0.0(stylelint@18.2.0):
     dependencies:
@@ -11758,8 +11764,8 @@ snapshots:
 
   stylelint-order@8.1.3(stylelint@18.2.0):
     dependencies:
-      postcss: 8.5.32
-      postcss-sorting: 10.0.0(postcss@8.5.32)
+      postcss: 8.5.35
+      postcss-sorting: 10.0.0(postcss@8.5.35)
       stylelint: 18.2.0
 
   stylelint-scss@7.5.0(stylelint@18.2.0):
@@ -11792,8 +11798,8 @@ snapshots:
       ignore: 7.0.17
       import-meta-resolve: 4.2.0
       picomatch: 4.0.7
-      postcss: 8.5.32
-      postcss-safe-parser: 7.1.0(postcss@8.5.32)
+      postcss: 8.5.35
+      postcss-safe-parser: 7.1.0(postcss@8.5.35)
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
       tinyglobby: 0.2.17
@@ -12293,7 +12299,7 @@ snapshots:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
-      postcss: 8.5.32
+      postcss: 8.5.35
       rollup: 4.62.2
       tinyglobby: 0.2.17
     optionalDependencies:
