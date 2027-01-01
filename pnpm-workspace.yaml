@@ -18,7 +18,7 @@ overrides:
   "@octokit/request-error": ^5.1.1
   "@babel/helpers": ^7.26.10
   "@tootallnate/once": ^2.0.1
-  glob: ^14.0.6
+  glob: ^15.0.14
   handlebars: ^4.7.10
   js-yaml: ^4.3.3
   "@isaacs/brace-expansion": ^5.0.1
@@ -33,7 +33,7 @@ overrides:
   axios: ^1.16.0
   dompurify: 3.5.0
   ajv@>=8.0.0: 8.18.0
-  semver@<5.7.2: ^5.7.2
+  semver@<5.7.2: ^5.7.3
   "zod@>=4.0.0 <4.6.6": ^4.6.6
   ws: ^8.23.4
   hosted-git-info@<2.8.9: ^2.8.9
@@ -42,7 +42,7 @@ overrides:
   katex: ^0.18.2
   vite: ^7.3.8
   semver@7: ^7.8.6
-  minimatch@10: ^10.2.3
+  minimatch@10: ^11.0.30
   domutils@^3: ^4.1.0
   minimatch@11: ^11.0.25
 onlyBuiltDependencies:
